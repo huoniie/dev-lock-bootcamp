@@ -1,9 +1,10 @@
 # Session 07 - DApps, Wallet & Testnet Transactions 
 
-* **Student:** Chu Thị Hương 
+* **Student:** Chu Thị Hương
 * **GitHub:** https://github.com/huoniie.git
-* **Repository:** https://github.com/huoniie/dev-lock-bootcamp.git
 * **Submitted:** 2026-11-30
+* **Commit:** https://github.com/huoniie/dev-lock-bootcamp.git
+
 
 ---
 
