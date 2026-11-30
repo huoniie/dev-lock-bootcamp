@@ -1,14 +1,13 @@
-# Session 07 - DApps, Wallet & Testnet Transactions (Cardano Ecosystem)
+# Session 07 - DApps, Wallet & Testnet Transactions 
 
-* **Student:** Chu Thị Hương (`_houng._`)
+* **Student:** Chu Thị Hương 
 * **GitHub:** https://github.com/huoniie.git
 * **Repository:** https://github.com/huoniie/dev-lock-bootcamp.git
 * **Submitted:** 2026-11-30
-* **Network:** Cardano Pre-production Testnet (`Preprod`)
 
 ---
 
-## 1. Summary (Tóm tắt kiến thức)
+## 1. Summary 
 
 * **Mạng thử nghiệm (Testnet):** Môi trường mô phỏng hoạt động giống hệt Mainnet nhưng sử dụng token thử nghiệm không có giá trị kinh tế thực (`tADA`), giúp lập trình viên và người dùng thử nghiệm ví, giao dịch và dApp an toàn.
 * **Ví tự lưu ký (Self-custodial Wallet):** Sử dụng ví **Eternl** (tiện ích mở rộng trên trình duyệt) để tự quản lý khóa bí mật, tạo địa chỉ ví mạng Preprod và tương tác với các ứng dụng phi tập trung (dApps).
@@ -67,8 +66,8 @@ Dưới đây là chi tiết các bước thực hành đã hoàn thành dựa t
 
 ---
 
-## 4. Attachments (Ảnh minh chứng)
-*(Đính kèm các ảnh chụp màn hình trong thư mục `images/` khi đẩy lên GitHub)*
+## 4. Attachments 
+
 1. `01-faucet-success.png`: Xác nhận nhận `10,000 tADA` từ Cardano Testnets Faucet kèm Transaction Hash.
 2. `02-eternl-transactions.png`: Lịch sử giao dịch nhận `+tA10,000` trên ví Eternl.
 3. `03-eternl-dapp-browser.png`: Trình duyệt dApp trên ví Eternl chọn Minswap.
