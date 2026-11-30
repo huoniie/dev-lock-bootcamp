@@ -73,14 +73,14 @@ Dưới đây là chi tiết các bước thực hành đã hoàn thành dựa t
 <img width="1214" height="619" alt="image" src="https://github.com/user-attachments/assets/59f0e4c7-f1fa-474f-b412-265e02230e91" />
 
 
-3. `02-eternl-transactions.png`: Lịch sử giao dịch nhận `+tA10,000` trên ví Eternl
+2. `02-eternl-transactions.png`: Lịch sử giao dịch nhận `+tA10,000` trên ví Eternl
   <img width="1534" height="900" alt="image" src="https://github.com/user-attachments/assets/0f0cf385-d83a-4fdc-a521-117385f17aa6" />
 
 
-5. `03-eternl-dapp-browser.png`: Trình duyệt dApp trên ví Eternl chọn Minswap.
+3. `03-eternl-dapp-browser.png`: Trình duyệt dApp trên ví Eternl chọn Minswap.
 <img width="1496" height="955" alt="image" src="https://github.com/user-attachments/assets/1ca5181f-e67e-42d7-abf2-85041fd5dd3f" />
 
 
-7. `04-minswap-connected.png`: Giao diện Minswap Portfolio hiển thị ví Eternl đã kết nối thành công với số dư `10,000 tA`.
+4. `04-minswap-connected.png`: Giao diện Minswap Portfolio hiển thị ví Eternl đã kết nối thành công với số dư `10,000 tA`.
    <img width="1530" height="954" alt="image" src="https://github.com/user-attachments/assets/e7a0c62d-00f0-4362-8e10-54a2040a0254" />
 
